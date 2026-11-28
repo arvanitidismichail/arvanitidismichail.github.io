@@ -100,7 +100,7 @@ def render_confs():
         rows = [c for c in CONFS if c["kind"] == kind]
         rows.sort(key=lambda c: (-c["year"], -c["month"], strip_tags(c["authors"])))
         out.append(f'    <h3>{heading} &mdash; {len(rows)} presentation{"s" if len(rows) != 1 else ""}</h3>')
-        out.append(f'    <div class="rows rise foldable" data-fold="5" data-fold-noun="{heading.lower()} presentations">')
+        out.append(f'    <div class="rows rise foldable" data-fold="3" data-fold-noun="{heading.lower()} presentations">')
         for c in rows:
             flag = ' <b>Invited talk.</b>' if c.get("invited") else ''
             out.append(f"""      <div class="row">
@@ -328,11 +328,14 @@ def render_lessons(lang):
     data = " ".join(f'data-{k}="{esc(U[k], quote=True)}"' for k in ("correct", "wrong", "copied", "loading", "running", "edit", "offline", "error"))
     return f"""    <h3>{esc(U['heading'])}</h3>
     <p class="lab-intro">{esc(U['intro'])}</p>
+    <div class="more-wrap lab-open-wrap"><button type="button" class="more-btn" id="lab-open" aria-expanded="false" aria-controls="lab-shell" data-open="{esc(U['open'], quote=True)}" data-close="{esc(U['close'], quote=True)}"><span>{esc(U['open'])}</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+    <div class="lab-shell" id="lab-shell">
     <div class="lab rise" {data}>
       <div class="lab-tabs"><span class="sort-seg" role="group" aria-label="{esc(U['lesson'])}">{''.join(tabs)}</span></div>
 {chr(10).join(arts)}
     </div>
-    <p class="lab-foot">{esc(U['webr']).replace("{link}", '<a href="https://docs.r-wasm.org/webr/latest/" target="_blank" rel="noopener">webR</a>')}</p>"""
+    <p class="lab-foot">{esc(U['webr']).replace("{link}", '<a href="https://docs.r-wasm.org/webr/latest/" target="_blank" rel="noopener">webR</a>')}</p>
+    </div>"""
 
 
 def cite_chart(lang):

@@ -317,6 +317,7 @@ STRINGS = [
      "Παρουσιάσεις κατόπιν αξιολόγησης. Ο αστερίσκος (*) δηλώνει τον παρουσιαστή.", 1),
     ("<h3>Oral &mdash; 13 presentations</h3>", "<h3>Προφορικές &mdash; 13 παρουσιάσεις</h3>", 1),
     ("<h3>Poster &mdash; 9 presentations</h3>", "<h3>Αναρτημένες (posters) &mdash; 9 παρουσιάσεις</h3>", 1),
+    ('data-fold-noun="certificates"', 'data-fold-noun="πιστοποιήσεις"', 1),
     ('data-fold-noun="oral presentations"', 'data-fold-noun="προφορικές παρουσιάσεις"', 1),
     ('data-fold-noun="poster presentations"', 'data-fold-noun="αναρτημένες παρουσιάσεις"', 1),
     ("<b>Invited talk.</b>", "<b>Προσκεκλημένη ομιλία.</b>", None),

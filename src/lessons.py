@@ -15,6 +15,7 @@
 
 UI = {
     "en": dict(
+        open="Open the interactive lessons", close="Hide the interactive lessons",
         heading="Interactive lessons",
         intro="Short notebooks for my students: read, play with the model, then run the code on the data you have "
               "just seen: R right here, or MATLAB on your own computer. The model runs in your browser; nothing is "
@@ -28,6 +29,7 @@ UI = {
         webr="R runs in your browser with {link}",
     ),
     "el": dict(
+        open="Άνοιγμα διαδραστικών μαθημάτων", close="Απόκρυψη διαδραστικών μαθημάτων",
         heading="Διαδραστικά μαθήματα",
         intro="Σύντομα notebooks για τους φοιτητές μου: διαβάστε, παίξτε με το μοντέλο και μετά τρέξτε τον κώδικα "
               "πάνω στα δεδομένα που μόλις είδατε: την R εδώ, ή το MATLAB στον δικό σας υπολογιστή. Το μοντέλο τρέχει "
