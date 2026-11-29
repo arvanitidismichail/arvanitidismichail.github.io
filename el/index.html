@@ -16,7 +16,7 @@
 <link rel="icon" href="../favicon-16.png" sizes="16x16" type="image/png">
 <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48 64x64">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<meta name="theme-color" content="#0d8b86">
+<meta name="theme-color" content="#0a2577">
 
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Michail Arvanitidis">
@@ -83,8 +83,8 @@
   --accent:     #103a63;
   --accent-2:   #17568f;
   --accent-soft:rgba(16, 58, 99, 0.07);
-  --mark:       #0d8b86;
-  --mark-soft:  rgba(13, 139, 134, 0.09);
+  --mark:       #0a2577;
+  --mark-soft:  rgba(10, 37, 119, 0.08);
   --on-accent:  #ffffff;
   --band:       #ffffff;
   --band-line:  #e7eaec;
@@ -109,8 +109,8 @@ html[data-theme="dark"] {
   --accent:     #7db4e8;
   --accent-2:   #9cc8f2;
   --accent-soft:rgba(125, 180, 232, 0.10);
-  --mark:       #3fc9c0;
-  --mark-soft:  rgba(63, 201, 192, 0.11);
+  --mark:       #6a8cf2;
+  --mark-soft:  rgba(106, 140, 242, 0.13);
   --on-accent:  #0c1319;
   --band:       #18222c;
   --band-line:  #222d38;
@@ -1179,7 +1179,7 @@ h1 .c { display: inline-block; }
 }
 .spine a.sheath.past::before { border-color: var(--mark); background: linear-gradient(90deg, var(--mark-soft), var(--paper)); }
 .spine a.sheath.on::before {
-  background: linear-gradient(90deg, #e9fffd -40%, var(--mark) 55%); border-color: var(--mark); transform: scaleX(1.18);
+  background: linear-gradient(90deg, #eef2ff -40%, var(--mark) 55%); border-color: var(--mark); transform: scaleX(1.18);
   box-shadow: 0 0 12px var(--mark), 0 0 0 4px var(--mark-soft);
 }
 .spine a.sheath:hover::before { border-color: var(--accent); }
@@ -1195,7 +1195,7 @@ h1 .c { display: inline-block; }
 /* the action potential, sitting at a node of Ranvier */
 .spine .ap {
   position: absolute; left: 50%; top: 0; width: 8px; height: 8px; margin: -4px 0 0 -4px;
-  border-radius: 50%; background: #e9fffd; box-shadow: 0 0 0 3px var(--mark), 0 0 14px 4px var(--mark);
+  border-radius: 50%; background: #eef2ff; box-shadow: 0 0 0 3px var(--mark), 0 0 14px 4px var(--mark);
   transform: translateY(var(--ap, 0px)); transition: transform .28s var(--ease-out);
   pointer-events: none; z-index: 2;
 }
@@ -1216,8 +1216,8 @@ h1 .c { display: inline-block; }
   opacity: 0; transition: opacity .6s ease;
 }
 .glow.on { opacity: 1; }
-:root { --glow-c: rgba(13, 139, 134, .07); }
-html[data-theme="dark"] { --glow-c: rgba(63, 201, 192, .085); }
+:root { --glow-c: rgba(10, 37, 119, .06); }
+html[data-theme="dark"] { --glow-c: rgba(106, 140, 242, .09); }
 html[data-theme="dark"] .glow { mix-blend-mode: screen; }
 @media print { .glow { display: none; } }
 
@@ -1577,7 +1577,7 @@ html:not(.js) .lab-tabs, html:not(.js) .viz, html:not(.js) .lab-run, html:not(.j
         <span class="k">Ο αυχένας στο διάστημα</span>
         <div class="neck-copy" aria-live="polite">
           <p class="neck-earth">Η αυχενική μοίρα της σπονδυλικής στήλης: επτά σπόνδυλοι, από τον Α1 έως τον Α7,
-          που χωρίζονται από δίσκους (τιρκουάζ) και διατηρούν μια ήπια καμπύλη προς τα εμπρός χάρη στους εν τω
+          που χωρίζονται από δίσκους (μπλε) και διατηρούν μια ήπια καμπύλη προς τα εμπρός χάρη στους εν τω
           βάθει μύες του αυχένα (κόκκινο).</p>
           <p class="neck-space" hidden>Χωρίς τη βαρύτητα να τη συμπιέζει, η σπονδυλική στήλη επιμηκύνεται. Οι δίσκοι
           απορροφούν υγρό και διογκώνονται, η καμπύλη του αυχένα ισιώνει και οι εν τω βάθει μύες, που δεν
@@ -2754,7 +2754,7 @@ mean_amp = mean(M(:))</pre>
         </a>
       </div>
       <span>&copy; 2026 Δρ Μιχαήλ Αρβανιτίδης. Με επιφύλαξη παντός δικαιώματος.</span>
-      <span>Τελευταία ενημέρωση: <time datetime="2026-11-28">28 Νοεμβρίου 2026</time></span>
+      <span>Τελευταία ενημέρωση: <time datetime="2026-11-29">29 Νοεμβρίου 2026</time></span>
     </div>
   </footer>
 
@@ -3313,7 +3313,7 @@ mean_amp = mean(M(:))</pre>
     var audio = null, sound = false;
     // a pentatonic scale, low-threshold units lowest
     var NOTES = [196, 220, 247, 294, 330, 392, 440, 494, 587, 659];
-    var ink = '#888', ink3 = '#888', mark = '#3fc9c0', grid = 'rgba(128,128,128,.15)', dark = true;
+    var ink = '#888', ink3 = '#888', mark = '#6a8cf2', grid = 'rgba(128,128,128,.15)', dark = true;
     var G = null;                         // anatomy geometry, rebuilt on resize
 
     var muColours = function () {
@@ -3553,7 +3553,7 @@ mean_amp = mean(M(:))</pre>
           pts.forEach(function (p) {
             mctx.fillStyle = mark;
             mctx.globalAlpha = alpha * 0.25; mctx.beginPath(); mctx.arc(p[0], p[1], k * 4.5, 0, 6.283); mctx.fill();
-            mctx.globalAlpha = alpha; mctx.fillStyle = dark ? '#e9fffd' : mark;
+            mctx.globalAlpha = alpha; mctx.fillStyle = dark ? '#eef2ff' : mark;
             mctx.beginPath(); mctx.arc(p[0], p[1], k * 1.7, 0, 6.283); mctx.fill();
           });
         });
@@ -4390,8 +4390,8 @@ if (stage) {
     const paint = () => {
       const dark = root.getAttribute('data-theme') === 'dark';
       bone.color.set(dark ? 0xdcd5c6 : 0xcabfa8);
-      disc.color.set(css('--mark') || '#3fc9c0');
-      disc.emissive.set(css('--mark') || '#3fc9c0');
+      disc.color.set(css('--mark') || '#6a8cf2');
+      disc.emissive.set(css('--mark') || '#6a8cf2');
       muscle.opacity = dark ? 0.5 : 0.58;
     };
     paint();

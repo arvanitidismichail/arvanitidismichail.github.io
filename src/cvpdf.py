@@ -44,7 +44,7 @@ ul.plain { list-style: none; margin: 0; padding: 0; }
 ul.plain > li { margin-bottom: 4.5pt; padding-left: 10pt; position: relative; break-inside: avoid; }
 ul.plain > li::before { content: "\\2022"; position: absolute; left: 0; color: #103a63; }
 .meta { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 8pt; color: #6b7581; display: block; }
-.yr { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 8pt; color: #0d8b86; font-weight: 600; }
+.yr { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 8pt; color: #0a2577; font-weight: 600; }
 ol.pubs { margin: 0; padding-left: 15pt; }
 ol.pubs li { margin-bottom: 5pt; break-inside: avoid; font-size: 9.1pt; }
 ol.pubs li b { color: #101821; }

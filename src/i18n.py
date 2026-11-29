@@ -123,10 +123,10 @@ STRINGS = [
     ('<p class="neck-fallback">The 3D model needs WebGL, which this browser has turned off.</p>',
      '<p class="neck-fallback">Το τρισδιάστατο μοντέλο χρειάζεται WebGL, το οποίο είναι απενεργοποιημένο σε αυτόν τον περιηγητή.</p>', 1),
     ('<span class="k">The neck in space</span>', '<span class="k">Ο αυχένας στο διάστημα</span>', 1),
-    ("""<p class="neck-earth">The cervical spine: seven vertebrae, C1 to C7, separated by discs (teal) and held
+    ("""<p class="neck-earth">The cervical spine: seven vertebrae, C1 to C7, separated by discs (blue) and held
           in a gentle forward curve by the deep neck muscles (red).</p>""",
      """<p class="neck-earth">Η αυχενική μοίρα της σπονδυλικής στήλης: επτά σπόνδυλοι, από τον Α1 έως τον Α7,
-          που χωρίζονται από δίσκους (τιρκουάζ) και διατηρούν μια ήπια καμπύλη προς τα εμπρός χάρη στους εν τω
+          που χωρίζονται από δίσκους (μπλε) και διατηρούν μια ήπια καμπύλη προς τα εμπρός χάρη στους εν τω
           βάθει μύες του αυχένα (κόκκινο).</p>""", 1),
     ("""<p class="neck-space" hidden>Without gravity to compress it, the spine lengthens. The discs take on fluid
           and swell, the neck's curve flattens, and the deep neck muscles, no longer holding up the head, can lose
