@@ -234,4 +234,12 @@ PUBS = [
          title="EMG activity of the serratus anterior and trapezius muscles during the different phases of the push-up plus exercise on different support surfaces and different hand positions",
          journal="Journal of Physical Therapy Science", vol="2016;28(7):2114–2118", doi="10.1589/jpts.28.2114",
          topic="shoulder", note=None),
+
+    # ---- added automatically by weekly.py ----
+    dict(year=2026, status="published", first=False,
+         authors="Belavy D, Albracht K, Brisby H, Falla D, Scheuring R, Sovelius R, Wilke H, Rennerfelt K, <b>Arvanitidis M</b>, Arora N, Braunstein B, Göll F, Kaczorowski S, Moreira E, Teichert F, Armbrecht G",
+         title="Raumfahrtassoziierte Veränderungen der Halswirbelsäulenstruktur und Muskelfunktion bei Astronauten",
+         journal="physioscience", vol="2026;21(S 01):S9–S9", doi="10.1055/s-0046-1829479",
+         topic="",
+         note=None),
 ]
