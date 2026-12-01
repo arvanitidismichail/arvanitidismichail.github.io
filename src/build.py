@@ -15,6 +15,8 @@ from scholar import SCHOLAR, BY_YEAR, PAPERS  # noqa: E402
 from collab import HOME, CITIES  # noqa: E402
 import worldmap  # noqa: E402
 from lessons import UI as LAB_UI, LESSONS  # noqa: E402
+import cite  # noqa: E402
+import json  # noqa: E402
 
 HERE = Path(__file__).parent
 
@@ -81,6 +83,11 @@ def render_item(p):
     cites = scholar_cites(p)
     if cites:
         venue += f' <span class="cites"><span class="cl">Cited by</span> {cites}</span>'
+    if p["status"] == "published":
+        apa = html.escape(cite.apa(p), quote=True)
+        bib = html.escape(cite.bibtex(p), quote=True)
+        venue += (f' <button type="button" class="cite-btn" aria-expanded="false" '
+                  f'data-apa="{apa}" data-bib="{bib}">Cite</button>')
 
     note = (
         f'<p class="pub-note">{html.escape(p["note"])}</p>' if p.get("note") else ""
@@ -129,6 +136,46 @@ WEBSITE_LD = """<script type="application/ld+json">
 }
 </script>
 
+"""
+
+
+def page_ld(lang):
+    """ProfilePage for this language, plus every published paper as a
+    ScholarlyArticle written by the Person declared in the template."""
+    url = LANG[lang]["canonical"]
+    graph = [{
+        "@type": "ProfilePage",
+        "@id": url + "#page",
+        "url": url,
+        "inLanguage": lang,
+        "name": "Michail Arvanitidis" if lang == "en" else "\u039c\u03b9\u03c7\u03b1\u03ae\u03bb \u0391\u03c1\u03b2\u03b1\u03bd\u03b9\u03c4\u03af\u03b4\u03b7\u03c2",
+        "mainEntity": {"@id": cite.PERSON_ID},
+        "dateModified": "__UPDATED_ISO__",
+    }]
+    graph += [cite.article_ld(p) for p in PUBS if p["status"] == "published"]
+    body = json.dumps({"@context": "https://schema.org", "@graph": graph},
+                      ensure_ascii=False, indent=1)
+    return f'<script type="application/ld+json">\n{body}\n</script>\n'
+
+
+def sitemap(day):
+    alts = "".join(
+        f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{u}"/>'
+        for h, u in (("en", LANG["en"]["canonical"]), ("el", LANG["el"]["canonical"]),
+                     ("x-default", LANG["en"]["canonical"])))
+    urls = "".join(
+        f"\n  <url>\n    <loc>{LANG[l]['canonical']}</loc>\n    <lastmod>{day}</lastmod>{alts}\n  </url>"
+        for l in ("en", "el"))
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:xhtml="http://www.w3.org/1999/xhtml">' + urls + "\n</urlset>\n")
+
+
+ROBOTS = """User-agent: *
+Allow: /
+Disallow: /src/
+
+Sitemap: https://arvanitidismichail.com/sitemap.xml
 """
 
 
@@ -389,6 +436,7 @@ def fill(doc, lang):
     cfg = LANG[lang]
     # Google supports one site name per domain: declare WebSite on the root only
     doc = doc.replace("__WEBSITE_LD__", WEBSITE_LD if lang == "en" else "")
+    doc = doc.replace("__PAGE_LD__", page_ld(lang))
     doc = doc.replace("__LANG_HREF__", cfg["href"])
     doc = doc.replace("__LANG_CODE__", cfg["code"])
     doc = doc.replace("__LANG_LABEL__", cfg["label"])
@@ -520,6 +568,8 @@ def main():
 
     el_dest.parent.mkdir(parents=True, exist_ok=True)
     el_dest.write_text(el, encoding="utf-8")
+    (HERE.parent / "sitemap.xml").write_text(sitemap(day.isoformat()), encoding="utf-8")
+    (HERE.parent / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     print(f"wrote {el_dest} — {len(el):,} bytes")
     left = leftover_english(el)
     if left:

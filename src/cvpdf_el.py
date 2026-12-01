@@ -224,11 +224,14 @@ def translate(doc):
     return doc.replace('<html lang="en">', '<html lang="el">', 1)
 
 
+CHROME = cvpdf.CHROME
+
+
 def main():
     OUT_HTML.write_text(translate(cvpdf.build_html()), encoding="utf-8")
     subprocess.run(
         [
-            "/opt/pw-browsers/chromium-1194/chrome-linux/chrome",
+            CHROME,
             "--headless", "--disable-gpu", "--no-sandbox",
             "--no-pdf-header-footer",
             "--virtual-time-budget=8000",

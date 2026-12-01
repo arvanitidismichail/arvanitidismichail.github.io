@@ -9,6 +9,11 @@ sys.path.insert(0, str(Path(__file__).parent))
 from pubs import PUBS  # noqa: E402
 from conferences import CONFS  # noqa: E402
 
+CHROME = next((c for c in (
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/opt/pw-browsers/chromium-1194/chrome-linux/chrome",
+) if Path(c).exists()), "google-chrome")
+
 OUT_HTML = Path(__file__).parent / "cv_print.html"
 OUT_PDF = Path(__file__).parent.parent / "CV_Michail_Arvanitidis.pdf"
 
@@ -307,7 +312,7 @@ def main():
     OUT_HTML.write_text(build_html(), encoding="utf-8")
     subprocess.run(
         [
-            "/opt/pw-browsers/chromium-1194/chrome-linux/chrome",
+            CHROME,
             "--headless", "--disable-gpu", "--no-sandbox",
             "--no-pdf-header-footer",
             "--virtual-time-budget=8000",
