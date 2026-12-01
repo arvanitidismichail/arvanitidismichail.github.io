@@ -420,7 +420,6 @@ h1 {
   transition: border-color .18s ease, transform .18s ease;
 }
 main > section:nth-of-type(odd) .strand { background: var(--paper); }
-.strand:hover { border-color: var(--mark); transform: translateY(-2px); }
 .strand .k {
   font-family: var(--sans);
   font-size: .75rem; font-weight: 600; letter-spacing: .13em;
@@ -442,11 +441,6 @@ main > section:nth-of-type(odd) .strand { background: var(--paper); }
   padding: .72rem 1rem .72rem .85rem; background: var(--surface);
   transition: border-color .17s ease, color .17s ease, background .17s ease, transform .17s ease;
 }
-.tags .tag:hover {
-  border-color: var(--mark); color: var(--ink);
-  background: var(--mark-soft); transform: translateY(-2px);
-}
-.tags .tag:hover .ti { stroke: var(--mark); }
 .tags .ti {
   width: 16px; height: 16px; flex: none;
   fill: none; stroke: var(--accent); stroke-width: 1.6;
@@ -722,7 +716,6 @@ main > section { position: relative; }
   background: var(--surface);
   transition: border-color .18s ease, transform .18s ease;
 }
-.figs figure:hover img { border-color: var(--mark); transform: translateY(-2px); }
 .figs figcaption {
   font-family: var(--sans);
   font-size: .75rem; line-height: 1.5; letter-spacing: .035em;
