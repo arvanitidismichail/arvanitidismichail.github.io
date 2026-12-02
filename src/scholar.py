@@ -2,9 +2,9 @@
 # chart beside it, and the citation count on each publication.
 # Refresh with:  python3 update_scholar.py   (fetches the profile, rewrites this file, rebuilds)
 # Or edit the numbers by hand and run build.py.
-SCHOLAR = dict(citations=416, h_index=12, i10_index=14, as_of="2026-12-02")
+SCHOLAR = dict(citations=415, h_index=12, i10_index=14, as_of="2026-12-02")
 
-BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 35, 2023: 19, 2024: 62, 2025: 116, 2026: 162}
+BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 10, 2022: 35, 2023: 19, 2024: 62, 2025: 116, 2026: 162}
 
 # (title on Scholar, citations)
 PAPERS = [
@@ -13,7 +13,7 @@ PAPERS = [
     ('Spatial distribution of lumbar erector spinae muscle activity in individuals with and without chronic low back pain during a dynamic isokinetic fatiguing task', 48),
     ('Does pain influence control of muscle force? A systematic review and meta‐analysis', 33),
     ('Bipolar versus high-density surface electromyography for evaluating risk in fatiguing frequency-dependent lifting activities', 28),
-    ('EMG activity of the serratus anterior and trapezius muscles during the different phases of the push-up plus exercise on different support surfaces and different hand positions', 27),
+    ('EMG activity of the serratus anterior and trapezius muscles during the different phases of the push-up plus exercise on different support surfaces and different hand positions', 26),
     ('Low back pain–Induced dynamic trunk muscle control impairments are associated with altered spatial EMG–Torque relationships', 24),
     ('Can visual feedback on upper trapezius high-density surface electromyography increase time to task failure of an endurance task?', 20),
     ('Eccentric exercise-induced delayed onset trunk muscle soreness alters high-density surface EMG-torque relationships and lumbar kinematics', 18),
