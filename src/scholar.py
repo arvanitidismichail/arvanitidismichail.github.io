@@ -2,9 +2,9 @@
 # chart beside it, and the citation count on each publication.
 # Refresh with:  python3 update_scholar.py   (fetches the profile, rewrites this file, rebuilds)
 # Or edit the numbers by hand and run build.py.
-SCHOLAR = dict(citations=415, h_index=12, i10_index=14, as_of="2026-12-03")
+SCHOLAR = dict(citations=418, h_index=12, i10_index=14, as_of="2026-12-04")
 
-BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 10, 2022: 35, 2023: 19, 2024: 62, 2025: 116, 2026: 162}
+BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 19, 2024: 62, 2025: 115, 2026: 164}
 
 # (title on Scholar, citations)
 PAPERS = [
@@ -13,12 +13,12 @@ PAPERS = [
     ('Spatial distribution of lumbar erector spinae muscle activity in individuals with and without chronic low back pain during a dynamic isokinetic fatiguing task', 48),
     ('Does pain influence control of muscle force? A systematic review and meta‐analysis', 33),
     ('Bipolar versus high-density surface electromyography for evaluating risk in fatiguing frequency-dependent lifting activities', 28),
-    ('EMG activity of the serratus anterior and trapezius muscles during the different phases of the push-up plus exercise on different support surfaces and different hand positions', 26),
+    ('EMG activity of the serratus anterior and trapezius muscles during the different phases of the push-up plus exercise on different support surfaces and different hand positions', 27),
     ('Low back pain–Induced dynamic trunk muscle control impairments are associated with altered spatial EMG–Torque relationships', 24),
     ('Can visual feedback on upper trapezius high-density surface electromyography increase time to task failure of an endurance task?', 20),
     ('Eccentric exercise-induced delayed onset trunk muscle soreness alters high-density surface EMG-torque relationships and lumbar kinematics', 18),
     ('Achilles tendon morpho-mechanical parameters are related to triceps surae motor unit firing properties', 15),
-    ('Cervical spine and muscle adaptation after spaceflight and relationship to herniation risk: protocol from ‘Cervical in Space’trial', 13),
+    ('Cervical spine and muscle adaptation after spaceflight and relationship to herniation risk: protocol from ‘Cervical in Space’trial', 14),
     ('Does pain influence force steadiness? A protocol for a systematic review', 12),
     ('Load and muscle‐dependent changes in triceps surae motor unit firing properties in individuals with non‐insertional Achilles tendinopathy', 10),
     ('Is manual therapy of the diaphragm effective for people with obstructive lung diseases? A systematic review', 10),
@@ -27,8 +27,8 @@ PAPERS = [
     ('Reduced knee extensor torque steadiness and increased motor unit discharge rate variability in young people with patellofemoral pain: a pilot study', 6),
     ('Novel metrics for high-density sEMG analysis in the time–space domain during sustained isometric contractions', 6),
     ('Diagnostic accuracy of physical examination tests for painful cervical radiculopathy: update of a systematic review and meta-analysis', 5),
+    ('The effects of ageing on fatigue and endurance of the spinal extensor muscles: a systematic review and meta-analysis', 5),
     ('Fatigue-induced alterations in the spatial distribution of lumbar erector spinae activity in older versus young adults', 4),
-    ('The effects of ageing on fatigue and endurance of the spinal extensor muscles: a systematic review and meta-analysis', 4),
     ('Load and muscle dependent changes in triceps surae motor unit firing properties and motor unit firing-torque relationships in individuals with non-insertional Achilles tendinopathy', 4),
     ('Evaluating the efficacy of wearable biofeedback on the outcomes of exercise interventions in people with chronic non-specific spinal pain: protocol for a systematic review and\xa0…', 4),
     ('Association between neck muscle size and physical features in individuals with chronic non-specific neck pain: A systematic review', 3),
