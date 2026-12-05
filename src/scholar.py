@@ -2,9 +2,9 @@
 # chart beside it, and the citation count on each publication.
 # Refresh with:  python3 update_scholar.py   (fetches the profile, rewrites this file, rebuilds)
 # Or edit the numbers by hand and run build.py.
-SCHOLAR = dict(citations=418, h_index=12, i10_index=14, as_of="2026-12-05")
+SCHOLAR = dict(citations=420, h_index=12, i10_index=14, as_of="2026-12-05")
 
-BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 19, 2024: 62, 2025: 115, 2026: 164}
+BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 19, 2024: 62, 2025: 115, 2026: 166}
 
 # (title on Scholar, citations)
 PAPERS = [
@@ -16,7 +16,7 @@ PAPERS = [
     ('EMG activity of the serratus anterior and trapezius muscles during the different phases of the push-up plus exercise on different support surfaces and different hand positions', 27),
     ('Low back pain–Induced dynamic trunk muscle control impairments are associated with altered spatial EMG–Torque relationships', 24),
     ('Can visual feedback on upper trapezius high-density surface electromyography increase time to task failure of an endurance task?', 20),
-    ('Eccentric exercise-induced delayed onset trunk muscle soreness alters high-density surface EMG-torque relationships and lumbar kinematics', 18),
+    ('Eccentric exercise-induced delayed onset trunk muscle soreness alters high-density surface EMG-torque relationships and lumbar kinematics', 19),
     ('Achilles tendon morpho-mechanical parameters are related to triceps surae motor unit firing properties', 15),
     ('Cervical spine and muscle adaptation after spaceflight and relationship to herniation risk: protocol from ‘Cervical in Space’trial', 14),
     ('Does pain influence force steadiness? A protocol for a systematic review', 12),
@@ -29,15 +29,16 @@ PAPERS = [
     ('Diagnostic accuracy of physical examination tests for painful cervical radiculopathy: update of a systematic review and meta-analysis', 5),
     ('The effects of ageing on fatigue and endurance of the spinal extensor muscles: a systematic review and meta-analysis', 5),
     ('Fatigue-induced alterations in the spatial distribution of lumbar erector spinae activity in older versus young adults', 4),
+    ('Association between neck muscle size and physical features in individuals with chronic non-specific neck pain: A systematic review', 4),
     ('Load and muscle dependent changes in triceps surae motor unit firing properties and motor unit firing-torque relationships in individuals with non-insertional Achilles tendinopathy', 4),
     ('Evaluating the efficacy of wearable biofeedback on the outcomes of exercise interventions in people with chronic non-specific spinal pain: protocol for a systematic review and\xa0…', 4),
-    ('Association between neck muscle size and physical features in individuals with chronic non-specific neck pain: A systematic review', 3),
     ('Eccentric and Concentric Torque Feedback Training Induce Similar Clinical Improvements but Distinct Triceps Surae Motor Unit Adaptations in Non-Insertional Achilles\xa0…', 3),
     ('Does pain alter the spatial distribution of muscle activity in people experiencing spinal pain? A systematic review and meta-analysis', 2),
     ('Torque visuomotor feedback training versus standard eccentric exercise for the management of patellar tendinopathy: protocol for a randomised controlled trial', 2),
     ('Interactions between motor unit firing and fascicle dynamics during shortening and lengthening contractions', 1),
     ('Age-related alterations in trunk extensor force control during isometric and isokinetic contractions', 1),
     ('Erector spinae muscle fibre size estimation using high-density surface electromyography in people with and without non-specific chronic low back pain: a cross-sectional study', 0),
+    ('Raumfahrtassoziierte Veränderungen der Halswirbelsäulenstruktur und Muskelfunktion bei Astronauten', 0),
     ('Effects of aging on fatigue resistance and neuromuscular control of the trunk extensor muscles during isokinetic contractions', 0),
     ('Longitudinal Evaluation of Cervical Spine Structure, Function, and Disc Herniation in Astronauts', 0),
     ('Spaceflight-Associated Changes in Cervical Spine Structure, Muscle Function, and Disc Health in Astronauts', 0),
