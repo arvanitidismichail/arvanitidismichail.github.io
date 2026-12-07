@@ -242,4 +242,20 @@ PUBS = [
          journal="physioscience", vol="2026;21(S 01):S9–S9", doi="10.1055/s-0046-1829479",
          topic="",
          note=None),
+
+    # ---- added automatically by weekly.py ----
+    dict(year=2026, status="published", first=False,
+         authors="Selvamoorthy R, <b>Arvanitidis M</b>, Negro F, Pincheira P, Evans D, Martinez-Valdes E",
+         title="Association between resting patellar tendon and vasti muscle characteristics and motor unit firing properties during isometric knee extension",
+         journal="Journal of Biomechanics", vol="2026", doi="10.1016/j.jbiomech.2026.113731",
+         topic="",
+         note=None),
+
+    # ---- added automatically by weekly.py ----
+    dict(year=2026, status="published", first=False,
+         authors="Desmons M, <b>Arvanitidis M</b>, Jiménez-Grande D, Laforest T, Massé-Alarie H, Martinez-Valdes E",
+         title="Low back muscle motor control during learning of complex visuomotor task in healthy individuals",
+         journal="Neurodegenerative Diseases", vol="2026;26(Supplement_1):aduag006.052", doi="10.1159/ndd/aduag006.052",
+         topic="",
+         note=None),
 ]
