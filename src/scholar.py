@@ -2,27 +2,27 @@
 # chart beside it, and the citation count on each publication.
 # Refresh with:  python3 update_scholar.py   (fetches the profile, rewrites this file, rebuilds)
 # Or edit the numbers by hand and run build.py.
-SCHOLAR = dict(citations=422, h_index=12, i10_index=14, as_of="2026-12-07")
+SCHOLAR = dict(citations=426, h_index=12, i10_index=14, as_of="2026-12-08")
 
-BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 19, 2024: 62, 2025: 116, 2026: 167}
+BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 10, 2022: 36, 2023: 19, 2024: 63, 2025: 116, 2026: 170}
 
 # (title on Scholar, citations)
 PAPERS = [
     ('Pain-induced changes in motor unit discharge depend on recruitment threshold and contraction speed', 49),
+    ('Spatial distribution of lumbar erector spinae muscle activity in individuals with and without chronic low back pain during a dynamic isokinetic fatiguing task', 49),
     ('People with chronic low back pain display spatial alterations in high-density surface EMG-torque oscillations', 48),
-    ('Spatial distribution of lumbar erector spinae muscle activity in individuals with and without chronic low back pain during a dynamic isokinetic fatiguing task', 48),
-    ('Does pain influence control of muscle force? A systematic review and meta‐analysis', 34),
+    ('Does pain influence control of muscle force? A systematic review and meta‐analysis', 35),
     ('Bipolar versus high-density surface electromyography for evaluating risk in fatiguing frequency-dependent lifting activities', 28),
-    ('EMG activity of the serratus anterior and trapezius muscles during the different phases of the push-up plus exercise on different support surfaces and different hand positions', 27),
-    ('Low back pain–Induced dynamic trunk muscle control impairments are associated with altered spatial EMG–Torque relationships', 24),
+    ('EMG activity of the serratus anterior and trapezius muscles during the different phases of the push-up plus exercise on different support surfaces and different hand positions', 26),
+    ('Low back pain–Induced dynamic trunk muscle control impairments are associated with altered spatial EMG–Torque relationships', 25),
+    ('Eccentric exercise-induced delayed onset trunk muscle soreness alters high-density surface EMG-torque relationships and lumbar kinematics', 20),
     ('Can visual feedback on upper trapezius high-density surface electromyography increase time to task failure of an endurance task?', 20),
-    ('Eccentric exercise-induced delayed onset trunk muscle soreness alters high-density surface EMG-torque relationships and lumbar kinematics', 19),
     ('Achilles tendon morpho-mechanical parameters are related to triceps surae motor unit firing properties', 15),
     ('Cervical spine and muscle adaptation after spaceflight and relationship to herniation risk: protocol from ‘Cervical in Space’trial', 14),
     ('Does pain influence force steadiness? A protocol for a systematic review', 12),
     ('Load and muscle‐dependent changes in triceps surae motor unit firing properties in individuals with non‐insertional Achilles tendinopathy', 10),
     ('Is manual therapy of the diaphragm effective for people with obstructive lung diseases? A systematic review', 10),
-    ('Validation of a novel device for assessing neck muscle strength', 8),
+    ('Validation of a novel device for assessing neck muscle strength', 9),
     ('Temporal differences in the myoelectric activity of lower limb muscles during rearfoot and forefoot running: A statistical parametric mapping approach', 8),
     ('Reduced knee extensor torque steadiness and increased motor unit discharge rate variability in young people with patellofemoral pain: a pilot study', 6),
     ('Diagnostic accuracy of physical examination tests for painful cervical radiculopathy: update of a systematic review and meta-analysis', 6),
