@@ -99,7 +99,7 @@ def conf_block(kind):
 
 def build_html():
     pending = [p for p in PUBS if p["status"] != "published"]
-    pending.sort(key=lambda p: (p["status"] != "review", p["title"]))
+    pending.sort(key=lambda p: ({"preprint": 0, "review": 1}.get(p["status"], 2), p["title"]))
     published = [p for p in PUBS if p["status"] == "published"]
     published.sort(key=lambda p: (-p["year"], p["title"]))
 
@@ -206,7 +206,7 @@ proposal PRO-AGE (91.8/100).</p>
       enhance human performance.</i> &pound;11,907 (2022). Contributed to the writing of the application.</li>
 </ul>
 
-<h2>Publications — Under Review &amp; In Preparation</h2>
+<h2>Publications — Preprints, Under Review &amp; In Preparation</h2>
 <ol class="pubs">
 {pend_items}
 </ol>

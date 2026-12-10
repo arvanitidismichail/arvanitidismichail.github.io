@@ -33,6 +33,8 @@ def search_blob(p):
         parts.append("first author arvanitidis")
     if p["status"] == "review":
         parts.append("under review preprint")
+    if p["status"] == "preprint":
+        parts.append("preprint")
     if p["status"] == "prep":
         parts.append("in preparation")
     return html.escape(" ".join(parts).lower(), quote=True)
@@ -60,6 +62,8 @@ def render_item(p):
     tags = []
     if p["status"] == "review":
         tags.append('<span class="badge badge-review">Under review</span>')
+    elif p["status"] == "preprint":
+        tags.append('<span class="badge badge-review">Preprint</span>')
     elif p["status"] == "prep":
         tags.append('<span class="badge badge-review">In preparation</span>')
     if p["first"]:
@@ -83,7 +87,7 @@ def render_item(p):
     cites = scholar_cites(p)
     if cites:
         venue += f' <span class="cites"><span class="cl">Cited by</span> {cites}</span>'
-    if p["status"] == "published":
+    if p["status"] in ("published", "preprint"):
         apa = html.escape(cite.apa(p), quote=True)
         bib = html.escape(cite.bibtex(p), quote=True)
         venue += (f' <button type="button" class="cite-btn" aria-expanded="false" '
@@ -524,14 +528,14 @@ def main():
     pending = [p for p in PUBS if p["status"] != "published"]
     published = [p for p in PUBS if p["status"] == "published"]
 
-    # order pending: review first, then prep
-    pending.sort(key=lambda p: (p["status"] != "review", p["title"]))
+    # order pending: preprints, then under review, then in preparation
+    pending.sort(key=lambda p: ({"preprint": 0, "review": 1}.get(p["status"], 2), p["title"]))
 
     out = []
 
     if pending:
         out.append('      <div class="year-group">')
-        out.append('        <h3 class="year-label pending">Under review &amp; in preparation</h3>')
+        out.append('        <h3 class="year-label pending">Preprints, under review &amp; in preparation</h3>')
         out.extend(render_item(p) for p in pending)
         out.append("      </div>")
 

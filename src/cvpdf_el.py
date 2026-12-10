@@ -107,10 +107,11 @@ proposal PRO-AGE (91.8/100).""",
     ("Contributed to the writing of the application.", "Συμμετοχή στη συγγραφή της πρότασης.", 1),
 
     # ---- publications ----
-    ("<h2>Publications — Under Review &amp; In Preparation</h2>",
-     "<h2>Δημοσιεύσεις — υπό κρίση και υπό προετοιμασία</h2>", 1),
+    ("<h2>Publications — Preprints, Under Review &amp; In Preparation</h2>",
+     "<h2>Δημοσιεύσεις — προδημοσιεύσεις, υπό κρίση και υπό προετοιμασία</h2>", 1),
     ("<h2>Peer-Reviewed Publications</h2>", "<h2>Δημοσιεύσεις σε περιοδικά με κριτές</h2>", 1),
     ("Under review", "Υπό κρίση", None),
+    ("</span> Preprint.", "</span> Προδημοσίευση.", None),
     ("In preparation", "Υπό προετοιμασία", None),
 
     # ---- conferences ----

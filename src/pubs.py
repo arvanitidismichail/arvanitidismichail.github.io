@@ -1,5 +1,5 @@
 # Publication dataset extracted from Part B2 MSCA PF CV (Aug 2026)
-# status: "published" | "review" | "prep"
+# status: "published" | "preprint" | "review" | "prep"
 
 PUBS = [
     # ---- Under review ----
@@ -35,13 +35,15 @@ PUBS = [
          topic="tendinopathy",
          note="Similar clinical improvements but distinct neuromechanical adaptations between training modes."),
 
-    # ---- In preparation ----
-    dict(year=2026, status="prep", first=True,
+    # ---- Preprints ----
+    dict(year=2026, status="preprint", first=True,
          authors="<b>Arvanitidis M</b>, Cerone GL, Gazzoni M, Falla D",
-         title="Real-time augmented reality biofeedback from high-density surface electromyography improves knee extensor endurance performance in humans",
-         journal="British Journal of Sports Medicine", vol="In preparation", doi=None,
+         title="Real-time visualization of spatial muscle activity using augmented reality improves endurance during dynamic knee extensions",
+         journal="bioRxiv", vol="Preprint", doi="10.64898/2026.11.11.765967",
          topic="biofeedback",
          note="AR HD-sEMG biofeedback modified spatial muscle activation and improved knee extensor endurance by 27%."),
+
+    # ---- In preparation ----
     dict(year=2026, status="prep", first=True,
          authors="<b>Arvanitidis M</b>, Contreras I, Negro F, Martinez-Valdes E",
          title="Assessing the interplay between neural drive and muscle contraction dynamics during postural tasks in older individuals",

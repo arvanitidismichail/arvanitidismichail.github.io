@@ -36,7 +36,7 @@ def norm(t):
     return re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
 
 
-ours = {norm(p["title"]) for p in PUBS if p["status"] in ("published", "review")}
+ours = {norm(p["title"]) for p in PUBS if p["status"] in ("published", "preprint", "review")}
 works = get("works", filter=f"author.orcid:{ORCID}", **{"per-page": 200},
             select="title,authorships")["results"]
 
