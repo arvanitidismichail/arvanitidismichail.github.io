@@ -137,7 +137,7 @@ Rehabilitation Sciences, University of Birmingham, United Kingdom. His current r
 cervical adaptations in NASA astronauts following spaceflight, aiming to enhance astronaut health
 for future missions. His main interests involve studying motor adaptations in pain-affected or
 vulnerable populations. He works principally with high-density surface electromyography, motor unit
-decomposition and isokinetic dynamometry, and has published 29 peer-reviewed papers (10 as first
+decomposition and isokinetic dynamometry, and has published __N_PUB__ peer-reviewed papers (__N_FIRST__ as first
 author). He holds a European Commission Seal of Excellence for the MSCA Postdoctoral Fellowship
 proposal PRO-AGE (91.8/100).</p>
 
@@ -308,8 +308,15 @@ Otago Exercise Programme (OEP) Leader Award, Later Life Training, 2015.</div>
 </body></html>"""
 
 
+def fill_counts(doc):
+    """Paper counts, computed so a new paper updates the profile text too."""
+    published = [p for p in PUBS if p["status"] == "published"]
+    return (doc.replace("__N_PUB__", str(len(published)))
+               .replace("__N_FIRST__", str(sum(1 for p in published if p["first"]))))
+
+
 def main():
-    OUT_HTML.write_text(build_html(), encoding="utf-8")
+    OUT_HTML.write_text(fill_counts(build_html()), encoding="utf-8")
     subprocess.run(
         [
             CHROME,

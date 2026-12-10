@@ -42,7 +42,7 @@ Rehabilitation Sciences, University of Birmingham, United Kingdom. His current r
 cervical adaptations in NASA astronauts following spaceflight, aiming to enhance astronaut health
 for future missions. His main interests involve studying motor adaptations in pain-affected or
 vulnerable populations. He works principally with high-density surface electromyography, motor unit
-decomposition and isokinetic dynamometry, and has published 29 peer-reviewed papers (10 as first
+decomposition and isokinetic dynamometry, and has published __N_PUB__ peer-reviewed papers (__N_FIRST__ as first
 author). He holds a European Commission Seal of Excellence for the MSCA Postdoctoral Fellowship
 proposal PRO-AGE (91.8/100).""",
      """Ο Δρ Μιχαήλ Αρβανιτίδης (PT, PhD, MSc, MMACP) είναι Μεταδιδακτορικός Ερευνητής στο Κέντρο
@@ -53,8 +53,8 @@ proposal PRO-AGE (91.8/100).""",
 Τα κύρια
 ερευνητικά του ενδιαφέροντα αφορούν τις κινητικές προσαρμογές σε πληθυσμούς με πόνο ή αυξημένη
 ευαλωτότητα. Εργάζεται κυρίως με ηλεκτρομυογραφία επιφανείας υψηλής πυκνότητας, αποσύνθεση
-κινητικών μονάδων και ισοκινητική δυναμομέτρηση, και έχει δημοσιεύσει 29 εργασίες σε περιοδικά με
-κριτές (10 ως πρώτος συγγραφέας). Του έχει απονεμηθεί Seal of Excellence της Ευρωπαϊκής Επιτροπής
+κινητικών μονάδων και ισοκινητική δυναμομέτρηση, και έχει δημοσιεύσει __N_PUB__ εργασίες σε περιοδικά με
+κριτές (__N_FIRST__ ως πρώτος συγγραφέας). Του έχει απονεμηθεί Seal of Excellence της Ευρωπαϊκής Επιτροπής
 για την πρόταση MSCA Postdoctoral Fellowship PRO-AGE (91,8/100).""", 1),
 
     # ---- experience ----
@@ -229,7 +229,7 @@ CHROME = cvpdf.CHROME
 
 
 def main():
-    OUT_HTML.write_text(translate(cvpdf.build_html()), encoding="utf-8")
+    OUT_HTML.write_text(cvpdf.fill_counts(translate(cvpdf.build_html())), encoding="utf-8")
     subprocess.run(
         [
             CHROME,
