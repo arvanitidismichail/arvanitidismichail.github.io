@@ -12,6 +12,7 @@
 <link rel="alternate" hreflang="x-default" href="https://arvanitidismichail.com/">
 
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-48.png" sizes="48x48" type="image/png">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="../favicon-16.png" sizes="16x16" type="image/png">
 <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48 64x64">
@@ -1617,6 +1618,12 @@ a:hover { text-decoration: underline; text-underline-offset: 2px; }
   max-width: var(--page-w); height: 100%; margin: 0 auto; padding: 0 var(--gutter);
   display: flex; align-items: center; gap: 1.4rem;
 }
+.nav-logo { flex: 0 0 auto; display: block; width: 30px; height: 30px; border-radius: 7px;
+            transition: transform .2s var(--ease-out), box-shadow .2s; }
+.nav-logo svg { display: block; width: 100%; height: 100%; }
+html[data-theme="dark"] .nav-logo { box-shadow: 0 0 0 1px rgba(255, 255, 255, .14); }
+.nav-logo:hover { transform: translateY(-1px); box-shadow: 0 0 0 3px var(--mark-soft); }
+.nav-logo:focus-visible { outline: 2px solid var(--mark); outline-offset: 2px; }
 .nav-name {
   font-size: 1.125rem; font-weight: 500; color: var(--ink);
   white-space: nowrap;
@@ -2964,6 +2971,7 @@ html:not(.js) .lab-tabs, html:not(.js) .viz, html:not(.js) .lab-run, html:not(.j
 
 <nav class="nav" aria-label="Ενότητες">
   <div class="nav-in">
+    <a href="#top" class="nav-logo" aria-label="Επιστροφή στην αρχή"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#102089"/><g fill="#ffffff"><path transform="translate(7.412 43.255) scale(0.01563 -0.01563)" d="M140 0V1440H384L860 484L1336 1440H1580V0H1326V860L908 0H812L394 860V0Z"/><path transform="translate(33.673 43.255) scale(0.01563 -0.01563)" d="M40 0 480 1440H886L1326 0H1046L654 1270H706L320 0ZM304 300V554H1064V300Z"/></g></svg></a>
     <a href="#top" class="nav-name">Μιχαήλ Αρβανιτίδης</a>
     <ul class="nav-list">
       <li><a href="#research">Έρευνα</a></li>

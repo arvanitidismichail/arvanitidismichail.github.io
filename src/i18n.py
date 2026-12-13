@@ -15,6 +15,7 @@ up. That is deliberate, not an omission.
 STRINGS = [
     # ---------- chrome ----------
     ("Skip to content", "Μετάβαση στο περιεχόμενο", 1),
+    ('class="nav-logo" aria-label="Back to top"', 'class="nav-logo" aria-label="Επιστροφή στην αρχή"', 1),
     ('<li><a href="#research">Research</a></li>', '<li><a href="#research">Έρευνα</a></li>', 1),
     ('<li><a href="#positions">Positions</a></li>', '<li><a href="#positions">Επαγγελματική πορεία</a></li>', 1),
     ('<li><a href="#publications">Publications</a></li>', '<li><a href="#publications">Δημοσιεύσεις</a></li>', 1),
