@@ -2,9 +2,9 @@
 # chart beside it, and the citation count on each publication.
 # Refresh with:  python3 update_scholar.py   (fetches the profile, rewrites this file, rebuilds)
 # Or edit the numbers by hand and run build.py.
-SCHOLAR = dict(citations=431, h_index=12, i10_index=14, as_of="2026-12-13")
+SCHOLAR = dict(citations=432, h_index=12, i10_index=14, as_of="2026-12-13")
 
-BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 10, 2022: 36, 2023: 19, 2024: 63, 2025: 116, 2026: 175}
+BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 19, 2024: 63, 2025: 116, 2026: 175}
 
 # (title on Scholar, citations)
 PAPERS = [
@@ -13,7 +13,7 @@ PAPERS = [
     ('People with chronic low back pain display spatial alterations in high-density surface EMG-torque oscillations', 48),
     ('Does pain influence control of muscle force? A systematic review and meta‐analysis', 35),
     ('Bipolar versus high-density surface electromyography for evaluating risk in fatiguing frequency-dependent lifting activities', 28),
-    ('EMG activity of the serratus anterior and trapezius muscles during the different phases of the push-up plus exercise on different support surfaces and different hand positions', 26),
+    ('EMG activity of the serratus anterior and trapezius muscles during the different phases of the push-up plus exercise on different support surfaces and different hand positions', 27),
     ('Low back pain–Induced dynamic trunk muscle control impairments are associated with altered spatial EMG–Torque relationships', 25),
     ('Eccentric exercise-induced delayed onset trunk muscle soreness alters high-density surface EMG-torque relationships and lumbar kinematics', 20),
     ('Can visual feedback on upper trapezius high-density surface electromyography increase time to task failure of an endurance task?', 20),
