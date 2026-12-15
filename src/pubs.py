@@ -238,10 +238,10 @@ PUBS = [
          topic="shoulder", note=None),
 
     # ---- added automatically by weekly.py ----
-    dict(year=2026, status="published", first=False,
+    dict(year=2027, status="published", first=False,
          authors="Selvamoorthy R, <b>Arvanitidis M</b>, Negro F, Pincheira P, Evans D, Martinez-Valdes E",
          title="Association between resting patellar tendon and vasti muscle characteristics and motor unit firing properties during isometric knee extension",
-         journal="Journal of Biomechanics", vol="2026", doi="10.1016/j.jbiomech.2026.113731",
+         journal="Journal of Biomechanics", vol="2027;211:113731", doi="10.1016/j.jbiomech.2026.113731",
          topic="",
          note=None),
 ]
