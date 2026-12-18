@@ -81,7 +81,7 @@
    "mainEntity": {
     "@id": "https://arvanitidismichail.com/#person"
    },
-   "dateModified": "2026-12-16"
+   "dateModified": "2026-12-18"
   },
   {
    "@type": "ScholarlyArticle",
@@ -2721,6 +2721,10 @@ html[data-theme="dark"] .glow { mix-blend-mode: screen; }
 }
 @media print { .tl-emg { display: none; } }
 
+/* Christmas: light snow over the page, 1 December to 6 January only */
+.snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 40; }
+@media print { .snow { display: none; } }
+
 /* the interactive lessons stay folded away until asked for */
 html.js .lab-shell:not(.open) { display: none; }
 .lab-open-wrap { justify-content: flex-start; margin-top: 1.1rem; }
@@ -4546,7 +4550,7 @@ mean_amp = mean(M(:))</pre>
         </a>
       </div>
       <span>&copy; 2026 Δρ Μιχαήλ Αρβανιτίδης. Με επιφύλαξη παντός δικαιώματος.</span>
-      <span>Τελευταία ενημέρωση: <time datetime="2026-12-16">16 Δεκεμβρίου 2026</time></span>
+      <span>Τελευταία ενημέρωση: <time datetime="2026-12-18">18 Δεκεμβρίου 2026</time></span>
     </div>
   </footer>
 
@@ -6463,6 +6467,79 @@ if (stage) {
     var ro = new ResizeObserver(function () { requestAnimationFrame(relayout); });
     traces.forEach(function (T) { ro.observe(T.list); });
   } else window.addEventListener('resize', relayout);
+})();
+</script>
+<script>
+(function () {
+  // only between 1 December and 6 January (Epiphany); it switches itself off
+  var now = new Date(), m = now.getMonth(), d = now.getDate();
+  if (!((m === 11) || (m === 0 && d <= 6))) return;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var cv = document.createElement('canvas');
+  if (!cv.getContext) return;
+  cv.className = 'snow'; cv.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(cv);
+  var ctx = cv.getContext('2d'), W = 0, H = 0, dpr = 1, flakes = [], t0 = 0;
+  function size() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = innerWidth; H = innerHeight;
+    cv.width = W * dpr; cv.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = Math.round(Math.min(90, W * H / 16000));
+    while (flakes.length < n) flakes.push(make(true));
+    flakes.length = n;
+  }
+  function make(anywhere) {
+    var z = Math.random();                       // depth: far flakes small, slow, faint
+    return { x: Math.random() * W, y: anywhere ? Math.random() * H : -10,
+             r: .8 + z * 2.4, v: 18 + z * 38, a: .25 + z * .55,
+             sway: 10 + Math.random() * 25, ph: Math.random() * 6.3, w: .4 + Math.random() * .8,
+             crystal: z > .55, rot: Math.random() * 6.3, spin: (Math.random() - .5) * 1.2 };
+  }
+  function colour() {
+    return document.documentElement.getAttribute('data-theme') === 'dark'
+      ? '255, 255, 255' : '120, 140, 190';
+  }
+  var running = true;
+  function frame(t) {
+    if (!running) return;
+    var dt = Math.min(.05, ((t - t0) || 16) / 1000); t0 = t;
+    ctx.clearRect(0, 0, W, H);
+    var c = colour();
+    for (var i = 0; i < flakes.length; i++) {
+      var f = flakes[i];
+      f.y += f.v * dt; f.ph += f.w * dt;
+      var x = f.x + Math.sin(f.ph) * f.sway;
+      if (f.y > H + 10) { flakes[i] = make(false); continue; }
+      if (f.crystal) {
+        // six arms, each with a pair of small branches
+        f.rot += f.spin * dt;
+        var R = f.r * 3.4;
+        ctx.save(); ctx.translate(x, f.y); ctx.rotate(f.rot);
+        ctx.strokeStyle = 'rgba(' + c + ',' + f.a + ')';
+        ctx.lineWidth = Math.max(.8, f.r * .38); ctx.lineCap = 'round';
+        ctx.beginPath();
+        for (var k = 0; k < 6; k++) {
+          ctx.moveTo(0, 0); ctx.lineTo(0, -R);
+          ctx.moveTo(0, -R * .55); ctx.lineTo(-R * .28, -R * .78);
+          ctx.moveTo(0, -R * .55); ctx.lineTo(R * .28, -R * .78);
+          ctx.rotate(1.0472);
+        }
+        ctx.stroke(); ctx.restore();
+      } else {
+        ctx.beginPath(); ctx.arc(x, f.y, f.r, 0, 6.2832);
+        ctx.fillStyle = 'rgba(' + c + ',' + f.a + ')'; ctx.fill();
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+  size();
+  addEventListener('resize', size);
+  document.addEventListener('visibilitychange', function () {
+    running = !document.hidden;
+    if (running) { t0 = 0; requestAnimationFrame(frame); }
+  });
+  requestAnimationFrame(frame);
 })();
 </script>
 </body>
