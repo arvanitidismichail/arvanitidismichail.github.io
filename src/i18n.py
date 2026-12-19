@@ -204,10 +204,6 @@ STRINGS = [
      '<div class="role">Εντεταλμένος Διδάσκων</div>', 1),
     ('target="_blank" rel="noopener">Department of Physiotherapy</a>, School of Health Sciences, International Hellenic University, Thessaloniki, Greece</div>',
      'target="_blank" rel="noopener">Τμήμα Φυσικοθεραπείας</a>, Σχολή Επιστημών Υγείας, Διεθνές Πανεπιστήμιο της Ελλάδος (ΔΙ.ΠΑ.Ε.), Θεσσαλονίκη</div>', 1),
-    ("Teaching the undergraduate courses <em>Physiotherapy in Special Populations</em>\n"
-     "          (theory and laboratory) and <em>Clinical Exercise Physiology – Ergometry</em>.",
-     "Διδασκαλία των προπτυχιακών μαθημάτων <em>Φυσικοθεραπεία σε Ειδικούς Πληθυσμούς</em>\n"
-     "          (θεωρία και εργαστήριο) και <em>Κλινική Εργοφυσιολογία – Εργομετρία</em>.", 1),
     ("<b>Physiotherapy in Special Populations</b> (theory and laboratory) and <b>Clinical Exercise\n"
      "          Physiology – Ergometry</b> — undergraduate courses, Department of Physiotherapy.",
      "<b>Φυσικοθεραπεία σε Ειδικούς Πληθυσμούς</b> (θεωρία και εργαστήριο) και <b>Κλινική\n"

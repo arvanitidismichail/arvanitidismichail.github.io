@@ -145,7 +145,6 @@ proposal PRO-AGE (91.8/100).</p>
 <div class="entry">
   <div class="hd"><span class="role">Adjunct Lecturer in Physiotherapy</span><span class="when">Sep 2026 – Present</span></div>
   <div class="where">Department of Physiotherapy, School of Health Sciences, International Hellenic University, Thessaloniki, Greece</div>
-  <div class="det">Teaching the undergraduate courses <i>Physiotherapy in Special Populations</i> (theory and laboratory) and <i>Clinical Exercise Physiology – Ergometry</i>.</div>
 </div>
 <div class="entry">
   <div class="hd"><span class="role">Post-doctoral Research Fellow</span><span class="when">Sep 2024 – Present</span></div>
