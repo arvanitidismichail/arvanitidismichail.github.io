@@ -201,7 +201,7 @@ STRINGS = [
     ('<div class="role">Pre-doctoral Research Fellow</div>',
      '<div class="role">Προδιδακτορικός Ερευνητής</div>', 2),
     ('<div class="role">Adjunct Lecturer in Physiotherapy</div>',
-     '<div class="role">Επικουρικός Διδάσκων Φυσικοθεραπείας</div>', 1),
+     '<div class="role">Εντεταλμένος Διδάσκων</div>', 1),
     ('target="_blank" rel="noopener">Department of Physiotherapy</a>, School of Health Sciences, International Hellenic University, Thessaloniki, Greece</div>',
      'target="_blank" rel="noopener">Τμήμα Φυσικοθεραπείας</a>, Σχολή Επιστημών Υγείας, Διεθνές Πανεπιστήμιο της Ελλάδος (ΔΙ.ΠΑ.Ε.), Θεσσαλονίκη</div>', 1),
     ("Teaching the undergraduate courses <em>Physiotherapy in Special Populations</em>\n"
@@ -213,7 +213,7 @@ STRINGS = [
      "<b>Φυσικοθεραπεία σε Ειδικούς Πληθυσμούς</b> (θεωρία και εργαστήριο) και <b>Κλινική\n"
      "          Εργοφυσιολογία – Εργομετρία</b> — προπτυχιακά μαθήματα, Τμήμα Φυσικοθεραπείας.", 1),
     ("International Hellenic University, Thessaloniki, Greece · Adjunct Lecturer",
-     "Διεθνές Πανεπιστήμιο της Ελλάδος (ΔΙ.ΠΑ.Ε.), Θεσσαλονίκη · Επικουρικός Διδάσκων", 1),
+     "Διεθνές Πανεπιστήμιο της Ελλάδος (ΔΙ.ΠΑ.Ε.), Θεσσαλονίκη · Εντεταλμένος Διδάσκων", 1),
     ('<div class="role">Specialist Musculoskeletal Physiotherapist</div>',
      '<div class="role">Εξειδικευμένος Μυοσκελετικός Φυσικοθεραπευτής</div>', 1),
     ('<div class="role">Musculoskeletal Physiotherapist</div>',
