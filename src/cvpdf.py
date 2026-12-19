@@ -143,6 +143,11 @@ proposal PRO-AGE (91.8/100).</p>
 
 <h2>Professional Experience</h2>
 <div class="entry">
+  <div class="hd"><span class="role">Adjunct Lecturer in Physiotherapy</span><span class="when">Sep 2026 – Present</span></div>
+  <div class="where">Department of Physiotherapy, School of Health Sciences, International Hellenic University, Thessaloniki, Greece</div>
+  <div class="det">Teaching the undergraduate courses <i>Physiotherapy in Special Populations</i> (theory and laboratory) and <i>Clinical Exercise Physiology – Ergometry</i>.</div>
+</div>
+<div class="entry">
   <div class="hd"><span class="role">Post-doctoral Research Fellow</span><span class="when">Sep 2024 – Present</span></div>
   <div class="where">CPR Spine, School of Sport, Exercise and Rehabilitation Sciences, University of Birmingham, UK</div>
   <div class="det">Mentor: Prof. Deborah Falla. Project: <i>Cervical in Space</i> — cervical spine and muscle adaptation after spaceflight and relationship to herniation risk.</div>
@@ -229,6 +234,7 @@ proposal PRO-AGE (91.8/100).</p>
 
 <h2>Teaching &amp; Mentoring</h2>
 <ul class="plain">
+  <li><b>Physiotherapy in Special Populations</b> (theory and laboratory) and <b>Clinical Exercise Physiology – Ergometry</b> — undergraduate courses, Department of Physiotherapy, International Hellenic University, Greece. <span class="meta">Adjunct Lecturer · 2026–present</span></li>
   <li><b>Neuromuscular Adaptations to Training</b> — postgraduate practical laboratories in isokinetic
       dynamometry and high-density EMG, University of Birmingham. <span class="meta">Annually 2020–2025 · ~204 students</span></li>
   <li><b>Analysis of Motor Performance</b> — undergraduate practical laboratories in isokinetic dynamometry
