@@ -24,7 +24,7 @@ PUBS = [
     dict(year=2026, status="published", first=False,
          authors="Purushotham S, Casolo A, <b>Arvanitidis M</b>, Grison A, Gardner A, Falla D",
          title="Erector spinae muscle fibre size estimation using high-density surface electromyography in people with and without non-specific chronic low back pain",
-         journal="Scientific Reports", vol="2026", doi="10.1038/s41598-026-75874-6",
+         journal="Scientific Reports", vol="2026;16(1):43269", doi="10.1038/s41598-026-75874-6",
          topic="low back pain",
          note="Non-invasive HD-sEMG approach to estimate erector spinae muscle fibre size."),
     dict(year=2025, status="review", first=False,
