@@ -2,15 +2,15 @@
 # chart beside it, and the citation count on each publication.
 # Refresh with:  python3 update_scholar.py   (fetches the profile, rewrites this file, rebuilds)
 # Or edit the numbers by hand and run build.py.
-SCHOLAR = dict(citations=433, h_index=12, i10_index=14, as_of="2026-12-20")
+SCHOLAR = dict(citations=435, h_index=12, i10_index=14, as_of="2026-12-21")
 
-BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 19, 2024: 63, 2025: 112, 2026: 180}
+BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 19, 2024: 63, 2025: 112, 2026: 181}
 
 # (title on Scholar, citations)
 PAPERS = [
     ('Pain-induced changes in motor unit discharge depend on recruitment threshold and contraction speed', 50),
+    ('People with chronic low back pain display spatial alterations in high-density surface EMG-torque oscillations', 49),
     ('Spatial distribution of lumbar erector spinae muscle activity in individuals with and without chronic low back pain during a dynamic isokinetic fatiguing task', 49),
-    ('People with chronic low back pain display spatial alterations in high-density surface EMG-torque oscillations', 48),
     ('Does pain influence control of muscle force? A systematic review and meta‐analysis', 35),
     ('Bipolar versus high-density surface electromyography for evaluating risk in fatiguing frequency-dependent lifting activities', 28),
     ('EMG activity of the serratus anterior and trapezius muscles during the different phases of the push-up plus exercise on different support surfaces and different hand positions', 27),
@@ -23,9 +23,9 @@ PAPERS = [
     ('Load and muscle‐dependent changes in triceps surae motor unit firing properties in individuals with non‐insertional Achilles tendinopathy', 11),
     ('Is manual therapy of the diaphragm effective for people with obstructive lung diseases? A systematic review', 10),
     ('Validation of a novel device for assessing neck muscle strength', 9),
+    ('Diagnostic accuracy of physical examination tests for painful cervical radiculopathy: update of a systematic review and meta-analysis', 8),
     ('Temporal differences in the myoelectric activity of lower limb muscles during rearfoot and forefoot running: A statistical parametric mapping approach', 8),
     ('Reduced knee extensor torque steadiness and increased motor unit discharge rate variability in young people with patellofemoral pain: a pilot study', 7),
-    ('Diagnostic accuracy of physical examination tests for painful cervical radiculopathy: update of a systematic review and meta-analysis', 7),
     ('Novel metrics for high-density sEMG analysis in the time–space domain during sustained isometric contractions', 6),
     ('The effects of ageing on fatigue and endurance of the spinal extensor muscles: a systematic review and meta-analysis', 5),
     ('Fatigue-induced alterations in the spatial distribution of lumbar erector spinae activity in older versus young adults', 4),
