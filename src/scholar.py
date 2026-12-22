@@ -2,9 +2,9 @@
 # chart beside it, and the citation count on each publication.
 # Refresh with:  python3 update_scholar.py   (fetches the profile, rewrites this file, rebuilds)
 # Or edit the numbers by hand and run build.py.
-SCHOLAR = dict(citations=435, h_index=12, i10_index=14, as_of="2026-12-21")
+SCHOLAR = dict(citations=436, h_index=12, i10_index=14, as_of="2026-12-22")
 
-BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 19, 2024: 63, 2025: 112, 2026: 181}
+BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 19, 2024: 63, 2025: 112, 2026: 182}
 
 # (title on Scholar, citations)
 PAPERS = [
@@ -33,8 +33,8 @@ PAPERS = [
     ('Load and muscle dependent changes in triceps surae motor unit firing properties and motor unit firing-torque relationships in individuals with non-insertional Achilles tendinopathy', 4),
     ('Evaluating the efficacy of wearable biofeedback on the outcomes of exercise interventions in people with chronic non-specific spinal pain: protocol for a systematic review and\xa0…', 4),
     ('Eccentric and Concentric Torque Feedback Training Induce Similar Clinical Improvements but Distinct Triceps Surae Motor Unit Adaptations in Non-Insertional Achilles\xa0…', 3),
+    ('Torque visuomotor feedback training versus standard eccentric exercise for the management of patellar tendinopathy: protocol for a randomised controlled trial', 3),
     ('Does pain alter the spatial distribution of muscle activity in people experiencing spinal pain? A systematic review and meta-analysis', 2),
-    ('Torque visuomotor feedback training versus standard eccentric exercise for the management of patellar tendinopathy: protocol for a randomised controlled trial', 2),
     ('Interactions between motor unit firing and fascicle dynamics during shortening and lengthening contractions', 1),
     ('Age-related alterations in trunk extensor force control during isometric and isokinetic contractions', 1),
     ('Association between resting patellar tendon and vasti muscle characteristics and motor unit firing properties during isometric knee extension', 0),
