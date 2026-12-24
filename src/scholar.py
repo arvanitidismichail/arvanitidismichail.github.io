@@ -2,7 +2,7 @@
 # chart beside it, and the citation count on each publication.
 # Refresh with:  python3 update_scholar.py   (fetches the profile, rewrites this file, rebuilds)
 # Or edit the numbers by hand and run build.py.
-SCHOLAR = dict(citations=436, h_index=12, i10_index=14, as_of="2026-12-23")
+SCHOLAR = dict(citations=436, h_index=12, i10_index=14, as_of="2026-12-24")
 
 BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 19, 2024: 63, 2025: 112, 2026: 182}
 
@@ -43,10 +43,10 @@ PAPERS = [
     ('Raumfahrtassoziierte Veränderungen der Halswirbelsäulenstruktur und Muskelfunktion bei Astronauten', 0),
     ('Effects of aging on fatigue resistance and neuromuscular control of the trunk extensor muscles during isokinetic contractions', 0),
     ('Longitudinal Evaluation of Cervical Spine Structure, Function, and Disc Herniation in Astronauts', 0),
+    ('Spaceflight-Associated Changes in Cervical Spine Structure, Muscle Function, and Disc Health in Astronauts', 0),
     ('The effect of eccentric exercise-induced delayed onset neck muscle soreness on force steadiness and the spatial distribution of neck extensor muscle activity', 0),
     ('Longitudinal Evaluation of cervical spine structures and function in astronauts and their relation to intervertebral disc herniation', 0),
     ('Real-time visualization of spatial muscle activity using augmented reality improves endurance during dynamic knee extensions', 0),
-    ('Spaceflight-Associated Changes in Cervical Spine Structure, Muscle Function, and Disc Health in Astronauts', 0),
     ('Effects of microgravity on neuromuscular control of the spine: a protocol for a systematic review and meta-analysis', 0),
     ('Anpassung der Halswirbelsäule in der Schwerelosigkeit und das Risiko von Bandscheibenvorfällen', 0),
     ('Control of trunk muscle force in individuals with low back pain: new insights revealed by high-density surface electromyography', 0),
