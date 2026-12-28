@@ -2,9 +2,9 @@
 # chart beside it, and the citation count on each publication.
 # Refresh with:  python3 update_scholar.py   (fetches the profile, rewrites this file, rebuilds)
 # Or edit the numbers by hand and run build.py.
-SCHOLAR = dict(citations=442, h_index=12, i10_index=15, as_of="2026-12-27")
+SCHOLAR = dict(citations=443, h_index=12, i10_index=16, as_of="2026-12-28")
 
-BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 24, 2024: 58, 2025: 113, 2026: 187}
+BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 24, 2024: 58, 2025: 113, 2026: 188}
 
 # (title on Scholar, citations)
 PAPERS = [
@@ -22,8 +22,8 @@ PAPERS = [
     ('Does pain influence force steadiness? A protocol for a systematic review', 12),
     ('Diagnostic accuracy of physical examination tests for painful cervical radiculopathy: update of a systematic review and meta-analysis', 11),
     ('Load and muscle‐dependent changes in triceps surae motor unit firing properties in individuals with non‐insertional Achilles tendinopathy', 11),
+    ('Validation of a novel device for assessing neck muscle strength', 10),
     ('Is manual therapy of the diaphragm effective for people with obstructive lung diseases? A systematic review', 10),
-    ('Validation of a novel device for assessing neck muscle strength', 9),
     ('Reduced knee extensor torque steadiness and increased motor unit discharge rate variability in young people with patellofemoral pain: a pilot study', 8),
     ('Temporal differences in the myoelectric activity of lower limb muscles during rearfoot and forefoot running: A statistical parametric mapping approach', 8),
     ('Novel metrics for high-density sEMG analysis in the time–space domain during sustained isometric contractions', 6),
