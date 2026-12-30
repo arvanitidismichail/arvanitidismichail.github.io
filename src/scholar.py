@@ -2,7 +2,7 @@
 # chart beside it, and the citation count on each publication.
 # Refresh with:  python3 update_scholar.py   (fetches the profile, rewrites this file, rebuilds)
 # Or edit the numbers by hand and run build.py.
-SCHOLAR = dict(citations=443, h_index=12, i10_index=16, as_of="2026-12-29")
+SCHOLAR = dict(citations=443, h_index=12, i10_index=16, as_of="2026-12-30")
 
 BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 24, 2024: 58, 2025: 113, 2026: 188}
 
