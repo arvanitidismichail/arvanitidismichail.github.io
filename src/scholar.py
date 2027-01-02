@@ -2,16 +2,16 @@
 # chart beside it, and the citation count on each publication.
 # Refresh with:  python3 update_scholar.py   (fetches the profile, rewrites this file, rebuilds)
 # Or edit the numbers by hand and run build.py.
-SCHOLAR = dict(citations=445, h_index=12, i10_index=16, as_of="2026-12-31")
+SCHOLAR = dict(citations=448, h_index=12, i10_index=16, as_of="2027-01-02")
 
-BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 24, 2024: 58, 2025: 113, 2026: 189}
+BY_YEAR = {2017: 2, 2018: 2, 2019: 2, 2020: 3, 2021: 11, 2022: 36, 2023: 24, 2024: 58, 2025: 113, 2026: 191}
 
 # (title on Scholar, citations)
 PAPERS = [
-    ('Pain-induced changes in motor unit discharge depend on recruitment threshold and contraction speed', 50),
+    ('Pain-induced changes in motor unit discharge depend on recruitment threshold and contraction speed', 51),
     ('People with chronic low back pain display spatial alterations in high-density surface EMG-torque oscillations', 49),
     ('Spatial distribution of lumbar erector spinae muscle activity in individuals with and without chronic low back pain during a dynamic isokinetic fatiguing task', 49),
-    ('Does pain influence control of muscle force? A systematic review and meta‐analysis', 37),
+    ('Does pain influence control of muscle force? A systematic review and meta‐analysis', 38),
     ('Bipolar versus high-density surface electromyography for evaluating risk in fatiguing frequency-dependent lifting activities', 28),
     ('EMG activity of the serratus anterior and trapezius muscles during the different phases of the push-up plus exercise on different support surfaces and different hand positions', 27),
     ('Low-back pain-induced dynamic trunk muscle control impairments are associated with altered spatial EMG-torque relationships', 25),
@@ -19,7 +19,7 @@ PAPERS = [
     ('Can visual feedback on upper trapezius high-density surface electromyography increase time to task failure of an endurance task?', 20),
     ('Achilles tendon morpho-mechanical parameters are related to triceps surae motor unit firing properties', 17),
     ('Cervical spine and muscle adaptation after spaceflight and relationship to herniation risk: protocol from ‘Cervical in Space’trial', 14),
-    ('Diagnostic accuracy of physical examination tests for painful cervical radiculopathy: update of a systematic review and meta-analysis', 12),
+    ('Diagnostic accuracy of physical examination tests for painful cervical radiculopathy: update of a systematic review and meta-analysis', 13),
     ('Does pain influence force steadiness? A protocol for a systematic review', 12),
     ('Load and muscle‐dependent changes in triceps surae motor unit firing properties in individuals with non‐insertional Achilles tendinopathy', 11),
     ('Validation of a novel device for assessing neck muscle strength', 10),
